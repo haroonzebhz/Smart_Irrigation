@@ -43,6 +43,38 @@ st.set_page_config(
 # ----------------------------- Visual identity -----------------------------
 st.markdown(
     """
+    /* Improve visibility of main page text */
+section.main .stMarkdown,
+section.main .stMarkdown p,
+section.main .stMarkdown h2,
+section.main .stMarkdown h3 {
+    color: #173b2d !important;
+}
+
+/* Improve form labels and captions */
+section.main label,
+section.main [data-testid="stWidgetLabel"] p,
+section.main [data-testid="stCaptionContainer"] {
+    color: #234b38 !important;
+    font-weight: 600;
+}
+
+/* Keep hero banner text white */
+section.main .hero h1 {
+    color: #ffffff !important;
+}
+
+section.main .hero p {
+    color: #e2f6eb !important;
+}
+
+/* Improve crop form appearance */
+section.main [data-testid="stForm"] {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #d5e7dc;
+    border-radius: 16px;
+    padding: 20px;
+}
     <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
     html, body, [class*="css"] {font-family:'DM Sans',sans-serif;}
